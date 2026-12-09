@@ -1,20 +1,20 @@
 {
-  "name": "recommonmark",
-  "package": "recommonmark",
-  "version": "1.0.0",
-  "title": "مكتبة recommonmark — مكتبة recommonmark للغة APL للغة APL",
-  "description": "مكتبة recommonmark للغة APL. كلمات عربية للغة APL تلف حزمة recommonmark.",
-  "entry": "recommonmark_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "recommonmark"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "recommonmark"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-recommonmark"
+ "name": "recommonmark",
+ "package": "recommonmark",
+ "version": "1.0.0",
+ "title": "مكتبة recommonmark للغة APL",
+ "description": "مكتبة recommonmark للغة APL. كلمات عربية للغة APL تلف حزمة recommonmark.",
+ "entry": "recommonmark_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "recommonmark"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "recommonmark"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-recommonmark"
 }
