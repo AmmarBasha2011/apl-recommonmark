@@ -3,7 +3,7 @@
  "package": "recommonmark",
  "version": "1.0.0",
  "title": "مكتبة recommonmark للغة APL",
- "description": "مكتبة recommonmark للغة APL. كلمات عربية للغة APL تلف حزمة recommonmark.",
+ "description": "كتابة CommonMark داخل Sphinx بأسماء عربية: المحلّل والحالات.",
  "entry": "recommonmark_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
